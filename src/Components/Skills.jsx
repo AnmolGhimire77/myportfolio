@@ -1,20 +1,23 @@
 
 import {
-  Code,
-  Palette,
+  Atom,
+  Braces,
+  Brush,
   Database,
-  Monitor
+  GitBranch,
+  Server,
+  Workflow
 } from "lucide-react";
 
 function Skills() {
   const skills = [
-    { name: "HTML", icon: <Code /> },
-    { name: "CSS", icon: <Palette /> },
-    { name: "JavaScript", icon: <Code /> },
-    { name: "React.js", icon: <Monitor /> },
-    { name: "Node.js", icon: <Database /> },
-    { name: "Express.js", icon: <Code /> },
-    { name: "Git & GitHub", icon: <Database /> }
+    { name: "HTML", icon: <Braces /> },
+    { name: "CSS", icon: <Brush /> },
+    { name: "JavaScript", icon: <Workflow /> },
+    { name: "React.js", icon: <Atom /> },
+    { name: "Node.js", icon: <Server /> },
+    { name: "Express.js", icon: <Database /> },
+    { name: "Git & GitHub", icon: <GitBranch /> }
   ];
 
   return (

@@ -9,8 +9,8 @@
 }
 
 body {
-  background: #0b0b12;
-  color: #ffffff;
+  background: #f8f6f0;
+  color: #332f28;
   font-family: 'Inter', sans-serif;
 }
 
@@ -27,10 +27,10 @@ a {
   background:
     radial-gradient(
       circle at 80% 40%,
-      #29205b 0%,
+      #eee2c9 0%,
       transparent 35%
     ),
-    #0b0b12;
+    #fbf9f3;
 }
 
 .hero-content {
@@ -38,7 +38,7 @@ a {
 }
 
 .welcome {
-  color: #a78bfa;
+  color: #927542;
   letter-spacing: 3px;
   margin-bottom: 25px;
 }
@@ -49,17 +49,17 @@ a {
 }
 
 .hero h1 span {
-  color: #a78bfa;
+  color: #927542;
 }
 
 .hero h2 {
   font-size: 30px;
   margin: 15px 0;
-  color: #c4b5fd;
+  color: #756344;
 }
 
 .description {
-  color: #a1a1aa;
+  color: #716b60;
   line-height: 1.8;
   max-width: 550px;
   margin-bottom: 30px;
@@ -79,21 +79,22 @@ a {
 }
 
 .primary-btn {
-  background: #8b5cf6;
+  background: #96763c;
   color: white;
 }
 
 .primary-btn:hover {
-  background: #7c3aed;
+  background: #7d6131;
   transform: translateY(-3px);
 }
 
 .secondary-btn {
-  border: 1px solid #8b5cf6;
+  border: 1px solid #b49a68;
 }
 
 .secondary-btn:hover {
-  background: #8b5cf6;
+  background: #96763c;
+  color: white;
 }
 
 .social-links {
@@ -103,7 +104,7 @@ a {
 }
 
 .social-links a {
-  color: #c4b5fd;
+  color: #806b43;
 }
 
 @media (max-width: 600px) {

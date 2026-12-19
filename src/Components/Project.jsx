@@ -1,4 +1,6 @@
 
+import "./Project.css";
+
 const projects = [
   {
     title: "Bakery Billing & Accounting App",
@@ -7,7 +9,7 @@ const projects = [
       "A React-based bakery billing application designed to manage product sales, generate invoices, calculate VAT, and maintain billing history.",
     technologies: ["React", "JavaScript", "CSS", "Vite", "LocalStorage"],
     github:
-      "https://github.com/AnmolGhimire77/BakeryBillsandAcountingApp",
+      "https://github.com/AnmolGhimire77/bakery-billing-app",
     demo: "https://bakery-billing-app.vercel.app/",
   },
 ];
